@@ -1,6 +1,6 @@
 # Docnity
 
-### Quality healthcare, closer to home.
+### Quality Healthcare At Your Home.
 
 Docnity is your trusted healthcare partner, bringing convenient care to your doorstep. We make it easier to access the support you need, with services designed around your well-being and comfort.
 
